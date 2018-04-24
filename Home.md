@@ -14,7 +14,7 @@ Currently this wiki page does not have much. It has been created for use in the 
 Contact me at kylelim8998@gmail.com for questions and we'll help you sort it out.
 
 ### Issues
-Find a bug or want to request a new feature? Please let us know by [Submitting an issue!](https://github.com/kyle8998/Vynchronize/issues submitting an issue)
+Find a bug or want to request a new feature? Please let us know by [Submitting an issue!](https://github.com/kyle8998/Vynchronize/issues)
 
 ### Licensing 
 Licensed under the MIT License
