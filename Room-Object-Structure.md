@@ -13,21 +13,26 @@ io.sockets.adapter.rooms['room-'+roomnum]
 |   .length
 │
 └───.currVideo
-│       .yt
-│       .dm
-│       .vimeo
+│   |   .yt
+│   |   .dm
+│   |   .vimeo
 |
 └───.prevVideo
 │   │
 │   └───.yt
-│   |   │   .id
-│   |   │   .time
+│   |   |   .id
+│   |   |   .time
 │   └───.dm
-│   |   │   .id
-│   |   │   .time
+│   |   |   .id
+│   |   |   .time
 │   └───.vimeo
 │       │   .id
 │       │   .time
+|
+└───.queue
+│   |   .yt
+│   |   .dm
+│   |   .vimeo
 |
 └───.sockets
     │   SOCKET-ID1
