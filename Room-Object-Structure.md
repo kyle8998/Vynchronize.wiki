@@ -1,4 +1,4 @@
-### Room Object Structure
+##### The Room Object
 
 io.sockets.adapter.rooms['room-'+roomnum]
 
@@ -33,19 +33,19 @@ io.sockets.adapter.rooms['room-'+roomnum]
 │   |
 |   └───.yt
 |   |   └───[{
-|   |   |   id,
+|   |   |   videoId,
 |   |   |   title
 |   |   |   }]
 |   |
 │   └───.dm
 |   |   └───[{
-|   |   |   id,
+|   |   |   videoId,
 |   |   |   title
 |   |   |   }]
 |   |
 │   └───.vimeo
 |   |   └───[{
-|   |   |   id,
+|   |   |   videoId,
 |   |   |   title
 |   |   |   }]
 |
