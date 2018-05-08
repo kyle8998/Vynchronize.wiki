@@ -6,9 +6,39 @@
 
 Functions located in server.js file
 
-**socket.on('play video', function(data)** - Play or pause the current video client based on the current video status for all sockets connected to the room
 
-**socket.on('play other', function(data)** - Plays current video client regardless of current status for all sockets connected to the room
+
+**socket.on('play video', function(data))**
+
+Parameters: { room: room }
+
+Play or pause the current video client based on the current video status for all sockets connected to the room. 
+
+
+
+**socket.on('play other', function(data))**
+
+Parameters: { room: room }
+
+Plays current video client regardless of current status for all sockets connected to the room. Calls justPlay() event function.
+
+
+
+**socket.on('pause other', function(data))**
+
+Parameters: { room: room }
+
+Pauses the current video client regardless of current status for all sockets connected to the room. Calls justPause() event function.
+
+
+
+**socket.on('seek other', function(data))**
+
+Parameters: { room: room, time: time }
+
+Seeks the video client to the specific time for all sockets connected to the room. Calls justSeek() event function.
+
+
 
 ---
 
@@ -16,7 +46,11 @@ Functions located in server.js file
 
 Functions located in sync.js file
 
-**socket.on('playVideoClient', function(data)** - Calls the play/pause function for the specific player
+**socket.on('playVideoClient', function(data))**
+
+Calls the play/pause function for the specific player.
+
+
 
 ---
 
@@ -24,4 +58,34 @@ Functions located in sync.js file
 
 Functions located in events.js file
 
-**socket.on('justPlay', function(data)** - Plays the video client for the specific player
+
+
+**function playOther(roomnum)**
+
+Calls 'play other' function in the server
+
+
+
+**socket.on('justPlay', function(data))**
+
+Plays the video client for the specific player
+
+
+
+**function pauseOther(roomnum)**
+
+Calls 'pause other' function in the server
+
+
+
+**socket.on('justPause', function(data)**
+
+Pauses the video client for the specific player
+
+
+
+**socket.on('justSeek', function(data)**
+
+Parameters: { time: time }
+
+Seeks the video client to the specific time
