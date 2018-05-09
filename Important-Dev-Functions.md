@@ -40,6 +40,13 @@ Seeks the video client to the specific time for all sockets connected to the roo
 
 
 
+**socket.on('play next', function(data, callback)**
+
+Parameters: {}, Callback function
+
+Grabs the next videoId from the queue, updates the queue with updateQueueVideos(), then calls the callback function passing in the retrieved videoId. The callback function should take the videoId and change to that video. 
+
+
 ---
 
 ### Sync Functions
@@ -84,8 +91,20 @@ Pauses the video client for the specific player
 
 
 
+**function seekOther(roomnum, currTime)**
+
+Calls 'seek other' function in the server
+
+
+
 **socket.on('justSeek', function(data)**
 
 Parameters: { time: time }
 
 Seeks the video client to the specific time
+
+
+
+**playNext(roomnum)** 
+
+Calls 'play next' function in the server. It passes a callback function changes the video with a 'change video' function call
