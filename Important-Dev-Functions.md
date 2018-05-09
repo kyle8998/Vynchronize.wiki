@@ -44,7 +44,7 @@ Seeks the video client to the specific time for all sockets connected to the roo
 
 Parameters: {}, Callback function
 
-Grabs the next videoId from the queue, updates the queue with updateQueueVideos(), then calls the callback function passing in the retrieved videoId. The callback function should take the videoId and change to that video. 
+Grabs the next videoId from the queue, updates the queue with updateQueueVideos(), then calls the callback function passing in the retrieved videoId. The callback function should take the videoId and change to that video. The videoId will be "QUEUE IS EMPTY" if the queue is empty. This signals to the callback function not to change the video and throw an error.
 
 
 ---
@@ -107,4 +107,4 @@ Seeks the video client to the specific time
 
 **playNext(roomnum)** 
 
-Calls 'play next' function in the server. It passes a callback function changes the video with a 'change video' function call
+Calls 'play next' function in the server. It passes a callback function changes the video with a 'change video' function call. Does not change anything if the queue is empty
