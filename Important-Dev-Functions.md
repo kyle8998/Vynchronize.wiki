@@ -2,9 +2,42 @@
 
 ---
 
-### Server Functions
+## Server Functions
 
 Functions located in server.js file
+
+
+
+### Initial Stuff
+
+**socket.on('new room', function(data, callback))**
+
+Parameters: room, callback
+
+Joins the new socket to the room. If the room currently does not exist, set the socket as the host socket and join the room.
+
+```
+io.sockets.adapter.rooms['room-' + socket.roomnum] Initialization:
+
+.host will store the host socket id
+
+.currPlayer = 0 (YouTube Default)
+
+.currVideo =  { yt, dm, vimeo } (Default video IDs)
+
+.prevVideo = { yt: {id, time}, dm: {id, time}, vimeo: {id, time} } (Previous video IDs and Times)
+
+.hostName = socket.username (Set the username of the host socket)
+
+.users = [socket.username] (Create user array)
+
+.queue = { yt, dm, vimeo } (Create empty queue where each item in the object is an array that holds objects)
+
+```
+
+See the [[Room Object Structure]] for more detail on the structure.
+
+It then sets the front end host label and updates the queue. It grabs the current video from the room object, changes the video, then syncs it up to the host of the room.
 
 
 
@@ -49,7 +82,7 @@ Grabs the next videoId from the queue, updates the queue with updateQueueVideos(
 
 ---
 
-### Sync Functions
+## Sync Functions
 
 Functions located in sync.js file
 
@@ -61,7 +94,7 @@ Calls the play/pause function for the specific player.
 
 ---
 
-### Event Functions
+## Event Functions
 
 Functions located in events.js file
 
