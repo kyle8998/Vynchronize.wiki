@@ -212,4 +212,11 @@ yt.js
 
 **socket.on('get title', function(data, callback))**
 
-Utilizes the YouTube V3 API to grab the title of a video. It takes in a callback function which it passes the video title in.
+Utilizes the YouTube V3 API to grab the title of a video. It takes in a callback function which it passes the video title in. It also calls 'notify alerts' with the enqueue code of 0 which calls the proper notify alert. 
+
+
+
+
+## notify.js
+
+All of the notify alert specific functions here
