@@ -1,6 +1,6 @@
 # Vynchronize
 
-[[Home |Home]] | [[Important Dev Functions]] | [[Room Object Structure]] | [[Releases |https://github.com/kyle8998/Vynchronize/releases]] | [[Issues |https://github.com/kyle8998/Vynchronize/issues]]
+[[Home |Home]] | [[Important Dev Functions]] | [[Room Object Structure]] | [[Variables]] | [[Releases |https://github.com/kyle8998/Vynchronize/releases]] | [[Issues |https://github.com/kyle8998/Vynchronize/issues]]
 
 
 ### What is Vynchronize?
