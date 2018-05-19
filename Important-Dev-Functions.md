@@ -2,11 +2,11 @@
 
 ---
 
+
+
 ## Server Functions
 
 Functions located in server.js file
-
-
 
 ### Initial Stuff
 
@@ -40,6 +40,8 @@ See the [[Room Object Structure]] for more detail on the structure.
 It then sets the front end host label and updates the queue. It grabs the current video from the room object, changes the video, then syncs it up to the host of the room.
 
 
+
+### Functional Stuff
 
 **socket.on('play video', function(data))**
 
@@ -80,11 +82,68 @@ Parameters: {}, Callback function
 Grabs the next videoId from the queue, updates the queue with updateQueueVideos(), then calls the callback function passing in the retrieved videoId. The callback function should take the videoId and change to that video. The videoId will be "QUEUE IS EMPTY" if the queue is empty. This signals to the callback function not to change the video and throw an error.
 
 
+
+**socket.on('enqueue video', function(data))**
+
+Paramters: { room: room, videoId: videoId }
+
+Calls 'get title' to grab a title, and pass in a callback function which will push the title and video id to the appropriate spot in the queue then updates the front end.
+
+
+
+
 ---
 
 ## Sync Functions
 
 Functions located in sync.js file
+
+
+### Server Side
+
+
+**function playVideo(roomnum)**
+
+Calls 'play video' function on the server
+
+
+
+**function syncVideo(roomnum)**
+
+Grabs the video data (currTime, state, videoId) and calls 'sync video' on the server
+
+
+
+**function syncAlert()**
+
+Generates a sync notify alert when pressing sync
+
+
+
+**function getTime()**
+
+Returns the current time for the player
+
+
+
+**function seekTo(time)**
+
+Seeks to the specific time for the player and plays the video
+
+
+
+**function idParse(videoId)**
+
+This parses the video Id out of a URL if the user provides a URL rather than a video id. This is used mainly for changeVideo and enqueueVideo
+
+
+
+**function enqueueVideo(roomnum)**
+
+This parses the videoId then adds it to the queue by calling 'enqueue video'
+
+
+### Client Side
 
 **socket.on('playVideoClient', function(data))**
 
@@ -141,3 +200,16 @@ Seeks the video client to the specific time
 **playNext(roomnum)** 
 
 Calls 'play next' function in the server. It passes a callback function changes the video with a 'change video' function call. Does not change anything if the queue is empty
+
+
+
+
+## Video Specific Functions
+
+### YouTube
+
+yt.js
+
+**socket.on('get title', function(data, callback))**
+
+Utilizes the YouTube V3 API to grab the title of a video. It takes in a callback function which it passes the video title in.
