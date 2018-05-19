@@ -2,6 +2,8 @@
 
 io.sockets.adapter.rooms['room-'+roomnum]
 
+From any socket, the room number can be accessed via socket.roomnum
+
 This is the special object generated for every room created. Here is it's structure:
 
 ```
