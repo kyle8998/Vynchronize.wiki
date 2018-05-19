@@ -2,8 +2,6 @@
 
 ---
 
-
-
 ## Server Functions
 
 Functions located in server.js file
@@ -91,6 +89,14 @@ Calls 'get title' to grab a title, and pass in a callback function which will pu
 
 
 
+**socket.on('notify alerts', function(data))
+
+Parameters: { alert: alert, ?: ? }
+
+Function to handle all notify alerts in the notify.js file. Alerts are organized with specific number codes:
+
+0. enqueue
+1. ?
 
 ---
 
