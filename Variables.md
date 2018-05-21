@@ -13,7 +13,8 @@ Some important variables
 **Notify Alerts**
 
 0. Enqueue
-1. ?
+1. Host Change
+2. Empty Queue
 
 ### Client Side
 
