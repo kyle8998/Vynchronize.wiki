@@ -95,8 +95,9 @@ Parameters: { alert: alert, ?: ? }
 
 Function to handle all notify alerts in the notify.js file. Alerts are organized with specific number codes:
 
-0. enqueue
-1. ?
+0. Enqueue
+1. Host Change
+2. Empty Queue
 
 ---
 
