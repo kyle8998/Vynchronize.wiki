@@ -1,6 +1,3 @@
-# Important Functions
-
----
 
 ## Server Functions
 
