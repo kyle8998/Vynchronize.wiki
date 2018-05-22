@@ -1,4 +1,3 @@
-# Variables
 
 Some important variables
 
