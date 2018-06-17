@@ -140,6 +140,8 @@ Seeks to the specific time for the player and plays the video
 
 This parses the video Id out of a URL if the user provides a URL rather than a video id. This is used mainly for changeVideo and enqueueVideo
 
+This returns the videoid "invalid" if the user enters a URL that is invalid.
+
 
 
 **function enqueueVideo(roomnum)**
