@@ -18,6 +18,7 @@ io.sockets.adapter.rooms['room-'+roomnum]
 │   |   .yt
 │   |   .dm
 │   |   .vimeo
+│   |   .html5
 |
 └───.prevVideo
 │   │
@@ -28,6 +29,9 @@ io.sockets.adapter.rooms['room-'+roomnum]
 │   |   |   .id
 │   |   |   .time
 │   └───.vimeo
+│   |   │   .id
+│   |   │   .time
+│   └───.html5
 │       │   .id
 │       │   .time
 |
@@ -50,6 +54,12 @@ io.sockets.adapter.rooms['room-'+roomnum]
 |   |   |   videoId,
 |   |   |   title
 |   |   |   }]
+|   |
+│   └───.html5
+|       └───[{
+|       |   videoId,
+|       |   title
+|       |   }]
 |
 └───.sockets
     │   SOCKET-ID1
